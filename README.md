@@ -40,6 +40,8 @@ gradle :lwjgl3:run
 | Help / Settings | **H** / **S** |
 | Toggle audio | **M** |
 
+**Difficulty:** Choose **Easy**, **Normal**, or **Veteran** on the title screen or in Settings. Your selection is saved between launches and applies to PLAY, DEMO, and future encounters when continuing a saved adventure. Easy reduces enemy health and attack; Normal uses the intended balance; Veteran increases enemy strength.
+
 **Combat tip:** Watch enemy attack warnings. Guarding helps against heavy strikes, and each completed turn restores **1 energy point**.
 
 ## Highlights
@@ -77,7 +79,7 @@ AnimeArenaRiftbound/
 **Framework:** libGDX / LWJGL3  
 **Build tool:** Gradle  
 **Primary platform:** Windows desktop  
-**Current development version:** **24**, documented in the changelog. The game itself is named simply **Anime Arena: Riftbound**.
+**Current development version:** **25**, documented in the changelog. The game itself is named simply **Anime Arena: Riftbound**.
 
 ## Credits & Fan-Project Notice
 
